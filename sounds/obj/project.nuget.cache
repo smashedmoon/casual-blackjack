@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "hd588XBoORs=",
+  "success": true,
+  "projectFilePath": "D:\\sharps\\sounds\\sounds\\sounds.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\david\\.nuget\\packages\\system.windows.extensions\\11.0.0-preview.3.26207.106\\system.windows.extensions.11.0.0-preview.3.26207.106.nupkg.sha512"
+  ],
+  "logs": []
+}

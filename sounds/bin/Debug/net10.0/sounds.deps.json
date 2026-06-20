@@ -1,0 +1,49 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "sounds/1.0.0": {
+        "dependencies": {
+          "System.Windows.Extensions": "11.0.0-preview.3.26207.106"
+        },
+        "runtime": {
+          "sounds.dll": {}
+        }
+      },
+      "System.Windows.Extensions/11.0.0-preview.3.26207.106": {
+        "runtime": {
+          "lib/net10.0/System.Windows.Extensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.20806"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Windows.Extensions.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.20806"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sounds/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Windows.Extensions/11.0.0-preview.3.26207.106": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uL3A7rO522oTPAXNh9Hvp/soYtnAOL1rGgyzM6T5sCza8N6P6vxLzTsDYQDg/IqgrZmiGvsMIpXqM0S4jt7zrA==",
+      "path": "system.windows.extensions/11.0.0-preview.3.26207.106",
+      "hashPath": "system.windows.extensions.11.0.0-preview.3.26207.106.nupkg.sha512"
+    }
+  }
+}
